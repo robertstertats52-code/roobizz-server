@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>roobizz | CS2 Server</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #090a10;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  padding: 25px;
+  background: #15151f;
+  border-bottom: 2px solid #e32636;
+}
+.logo { color: #ff2638; font-size: 30px; font-weight: bold; }
+.hero { padding: 90px 20px; }
+h1 { font-size: 48px; }
+.red { color: #ff2638; }
+p { color: #bbb; }
+button {
+  background: #e32636;
+  color: white;
+  border: 0;
+  padding: 16px 30px;
+  border-radius: 7px;
+  font-size: 17px;
+  cursor: pointer;
+}
+.card {
+  background: #171923;
+  border: 1px solid #343443;
+  border-radius: 12px;
+  padding: 28px;
+  margin: 20px auto;
+  max-width: 550px;
+}
+.owner { color: #ff2638; }
+.vip { color: #00e676; }
+footer { padding: 30px; color: #777; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ROOBIZZ</div>
+  <p>AWP • AIM • 5v5</p>
+</header>
+
+<section class="hero">
+  <h1>WELCOME TO <span class="red">ROOBIZZ</span></h1>
+  <p>Official CS2 AWP AIM 5v5 Server</p>
+  <br>
+  <button onclick="copyIP()">COPY SERVER IP</button>
+  <p id="status">87.76.218.5:25600</p>
+</section>
+
+<div class="card">
+  <h2>SERVER INFORMATION</h2>
+  <p>Status: CS2 Server</p>
+  <p>Mode: AWP / AIM / 5v5</p>
+  <p>IP: 87.76.218.5:25600</p>
+</div>
+
+<div class="card">
+  <h2>RANKS</h2>
+  <h2 class="vip">[VIP]</h2>
+  <p>VIP Player</p>
+  <h2 class="owner">[OWNER]</h2>
+  <p>Server Owner - roobizz</p>
+</div>
+
+<div class="card">
+  <h2>SERVER RULES</h2>
+  <p>1. Respect other players.</p>
+  <p>2. No cheating.</p>
+  <p>3. No spam.</p>
+  <p>4. Have fun!</p>
+</div>
+
+<footer>
+  ROOBIZZ CS2 SERVER © 2026
+</footer>
+
+<script>
+function copyIP() {
+  navigator.clipboard.writeText("87.76.218.5:25600");
+  document.getElementById("status").innerText = "IP COPIED!";
+}
+</script>
+
+</body>
+</html>
